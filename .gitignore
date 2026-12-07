@@ -1,0 +1,10 @@
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
