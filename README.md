@@ -1,8 +1,6 @@
 # Cross-Language Feedback Analysis
 
-A Streamlit NLP application for language detection, translation, and sentiment analysis of customer feedback.
-
-> **Attribution:** Originally published by mohammedriyashad — [https://github.com/mohammedriyashad/cross-language-feedback-analysis](https://github.com/mohammedriyashad/cross-language-feedback-analysis). Republished with permission. See [ATTRIBUTION.md](ATTRIBUTION.md). The original MIT licence is retained.
+A Streamlit NLP application for language detection, translation, and sentiment analysis of customer feedback
 
 ## Setup
 ```bash
